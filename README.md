@@ -3,8 +3,7 @@
 <!-- ================================================= -->
 
 <!-- 3D Cyber-Wave Header Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00c7ff&height=230&section=header&text=Kabilan%20A&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Computer%20Vision%20%7C%20Robotics&descAlignY=60&descSize=18" width="100%" alt="Header Banner"/>
+https://capsule-render.vercel.app/api?type=waving&color=302b63&height=200&section=header&text=Kabilan%20A&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Computer%20Vision%20%7C%20Robotics&descAlignY=60&descSize=16type=waving&color=0:0f0c29,50:302b63,100:00c7ff&height=230&section=header&text=Kabilan%20A&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Computer%20Vision%20%7C%20Robotics&descAlignY=60&descSize=18" width="100%" alt="Header Banner"/>
 </p>
 
 <p align="center">
