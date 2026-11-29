@@ -2,19 +2,21 @@
 <!--              KABILAN A - GITHUB PROFILE            -->
 <!-- ================================================= -->
 
-<!-- 3D Cyber-Wave Header Banner -->
-https://capsule-render.vercel.app/api?type=waving&color=302b63&height=200&section=header&text=Kabilan%20A&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Computer%20Vision%20%7C%20Robotics&descAlignY=60&descSize=16type=waving&color=0:0f0c29,50:302b63,100:00c7ff&height=230&section=header&text=Kabilan%20A&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Computer%20Vision%20%7C%20Robotics&descAlignY=60&descSize=18" width="100%" alt="Header Banner"/>
-</p>
+<div align="center">
+
+# Hi 👋, I'm Kabilan A
+
+### AI & Machine Learning Engineer | Computer Vision | Robotics & Automation
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Developer;Computer+Vision+Explorer;Robotics+%26+Automation;Building+Real-World+AI+Solutions" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/kabi-24">
-    <img src="https://komarev.com/ghpvc/?username=kabi-24&label=PROFILE+VIEWS&color=00c7ff&style=for-the-badge" alt="Profile views"/>
-  </a>
-</p>
+<a href="https://github.com/kabi-24">
+  <img src="https://komarev.com/ghpvc/?username=kabi-24&label=PROFILE+VIEWS&color=00c7ff&style=for-the-badge" alt="Profile views"/>
+</a>
+
+</div>
 
 ---
 
@@ -156,7 +158,8 @@ I am passionate about developing intelligent solutions using **AI, Machine Learn
   </a>
 </p>
 
-<!-- 3D Cyber-Wave Footer Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c7ff,50:302b63,100:0f0c29&height=120&section=footer&text=Building%20Intelligent%20Solutions%20for%20a%20Smarter%20Future&fontSize=18&fontColor=ffffff&fontAlignY=65" width="100%" alt="Footer Banner"/>
-</p>
+---
+
+<h3 align="center">
+  💡 "Building Intelligent Solutions for a Smarter Future."
+</h3>
